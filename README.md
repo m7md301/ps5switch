@@ -12,6 +12,13 @@ list is a config file, so it switches between any titles you name.
 Phone / PC ──► http://<console>:8080 ──► launch title PPSA99575 or PPSA99576
 ```
 
+
+## Screenshots
+
+| Phone | Desktop |
+| --- | --- |
+| <img src="docs/switch-phone.png" width="260" alt="PS5 Switch on a phone"> | <img src="docs/switch-desktop.png" width="520" alt="PS5 Switch on a desktop"> |
+
 ## Why
 
 PS5LM and PS5SD each want the console's one GPU memory pool (~11.4 GB), so they
