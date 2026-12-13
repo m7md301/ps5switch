@@ -1,0 +1,18 @@
+{
+  "name": "ps5switch",
+  "payloads": [
+    {
+      "id": "ps5switch",
+      "name": "PS5 Switch",
+      "filename": "ps5switch.elf",
+      "url": "https://github.com/m7md301/ps5switch/releases/latest/download/ps5switch.elf",
+      "version": "v1.0.0",
+      "last_update": "2026-12-13",
+      "description": "Web page on port 8080 that launches installed titles (built for PS5LM / PS5SD) and shows which one is up.",
+      "category": "Utilities",
+      "author": "m7md301",
+      "source": "https://github.com/m7md301/ps5switch",
+      "checksum": "fc6636d1b378f473090e8bea8144df81a38966c09c680e05354340337e811a19"
+    }
+  ]
+}
